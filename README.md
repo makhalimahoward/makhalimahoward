@@ -1,48 +1,24 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/howie-dark.svg">
-  <img src="images/howie.svg" alt="Howie" height="64">
-</picture>
+<a href="https://howardmakhalima.com"><picture><source media="(max-width: 600px)" srcset="images/hero-mobile.svg"><img src="images/hero.svg" width="100%" alt="Howard Makhalima, software developer in Bulawayo, Zimbabwe. I design and build websites, web apps, AI tools and logos. Open to remote roles and new projects."></picture></a>
 
-### Hi, I'm Howard Makhalima
+<p align="center">
+<a href="https://howardmakhalima.com"><img src="images/btn-portfolio.svg" width="150" alt="Portfolio"></a>
+<a href="https://howardmakhalima.com/assets/pdf/Howard-Makhalima-CV.pdf"><img src="images/btn-cv.svg" width="150" alt="My CV"></a>
+<a href="https://www.linkedin.com/in/howard-makhalima-147b27377"><img src="images/btn-linkedin.svg" width="150" alt="LinkedIn"></a>
+<a href="mailto:hmakhalima4@gmail.com"><img src="images/btn-email.svg" width="150" alt="Email me"></a>
+</p>
 
-I'm a software developer in Bulawayo, Zimbabwe. I design and build websites, web apps and AI tools, from the database to the screens people use.
-
-I'm in my final year of Computer Science at NUST, and I spent 40 weeks as a software engineering intern at Soft-IT Consultants. **I'm open to remote roles and new projects.**
-
-[Portfolio](https://howardmakhalima.com) · [CV](https://howardmakhalima.com/assets/pdf/Howard-Makhalima-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/howard-makhalima-147b27377) · [Email](mailto:hmakhalima4@gmail.com)
+I'm in my final year of Computer Science at NUST, and I spent 40 weeks as a software engineering intern at Soft-IT Consultants. I build the whole thing, from the database to the screens people use.
 
 ### Things I've built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://the-memory-canvas.pages.dev"><img src="images/memory-canvas.webp" alt="The Memory Canvas" width="100%"></a><br>
-      <b>The Memory Canvas</b><br>
-      A shared space for couples, with a journal, timeline and star calendar.<br>
-      <a href="https://the-memory-canvas.pages.dev">Live</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://demo-agento.pages.dev"><img src="images/shopagent.webp" alt="ShopAgent" width="100%"></a><br>
-      <b>ShopAgent</b><br>
-      A smart AI point of sale system you run by chatting to it.<br>
-      <a href="https://demo-agento.pages.dev">Live</a> · <a href="https://github.com/makhalimahoward/demo-agent">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://log-book-maker.pages.dev"><img src="images/log-book-maker.webp" alt="Log Book Maker" width="100%"></a><br>
-      <b>Log Book Maker</b><br>
-      Turns students' weekly attachment entries into log sheets, ready to print.<br>
-      <a href="https://log-book-maker.pages.dev">Live</a> · <a href="https://github.com/makhalimahoward/log-book-maker">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://juliaa-portfolio.pages.dev"><img src="images/julia-portfolio.webp" alt="Julia" width="100%"></a><br>
-      <b>Julia</b><br>
-      A free portfolio template with no frameworks and nothing to install.<br>
-      <a href="https://juliaa-portfolio.pages.dev">Live</a> · <a href="https://github.com/makhalimahoward/julia-portfolio">Code</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://the-memory-canvas.pages.dev"><img src="images/card-memory-canvas.svg" width="408" alt="The Memory Canvas: a shared space for couples"></a>
+<a href="https://demo-agento.pages.dev"><img src="images/card-shopagent.svg" width="408" alt="ShopAgent: a shop till you run by chatting to it"></a>
+<a href="https://log-book-maker.pages.dev"><img src="images/card-log-book-maker.svg" width="408" alt="Log Book Maker: log sheets, filled in and ready to print"></a>
+<a href="https://juliaa-portfolio.pages.dev"><img src="images/card-julia-portfolio.svg" width="408" alt="Julia: a free portfolio template"></a>
+</p>
+
+<p align="center">See the code: <a href="https://github.com/makhalimahoward/demo-agent">ShopAgent</a> · <a href="https://github.com/makhalimahoward/log-book-maker">Log Book Maker</a> · <a href="https://github.com/makhalimahoward/julia-portfolio">Julia</a></p>
 
 ### Private, happy to walk you through them
 
@@ -54,3 +30,5 @@ I'm in my final year of Computer Science at NUST, and I spent 40 weeks as a soft
 **Web:** JavaScript, HTML, CSS, React, PHP, C# and .NET<br>
 **Data and AI:** Python, scikit-learn, pandas, AI agents, MCP<br>
 **Backend and tools:** PostgreSQL, Supabase, Firebase, Cloudflare, Git, Linux
+
+<a href="https://howardmakhalima.com"><img src="images/build.svg" width="100%" alt="Let's build"></a>
