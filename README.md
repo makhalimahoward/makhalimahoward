@@ -7,7 +7,7 @@
 <a href="mailto:hmakhalima4@gmail.com"><img src="images/btn-email.svg" width="150" alt="Email me"></a>
 </p>
 
-I'm in my final year of Computer Science at NUST, and I spent 40 weeks as a software engineering intern at Soft-IT Consultants. I build the whole thing, from the database to the screens people use.
+I'm in my final year of Computer Science at NUST, and I spent a year as a software engineering intern at Soft-IT Consultants. I build the whole thing, from the database to the screens people use.
 
 ### Things I've built
 
